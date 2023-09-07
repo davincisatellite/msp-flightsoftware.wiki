@@ -1,6 +1,6 @@
 # Branching naming convention
 
-When creating a new branch for development, the name should look like `<category>/<component>[/reference]: <description>`
+When creating a new branch for development, the name should look like `<category>/<component>[/reference]/<description>`
 
 ### Category
 For the category, pick one of the following:
@@ -26,16 +26,19 @@ Include the relevant component, e.g.:
 ### Desciption
 Include a short description of what you are working on
 
-e.g.: `Detumple command`, `Checkerboard pattern write`
+e.g.: `detumple-command`, `checkerboard-pattern-write`
+
+> [!NOTE]
+> A branch name cannot contain whitespaces
 
 ### Reference (optional)
 When there exists an issue that is relevant to your branch, please include the reference number
 
 ### Examples
-* `feature/bitflip: Write support`
-* `fix/adcs/235: Detumple command flipped axis`
-* `hotfix/antenna/23: Remove deploy command`
-* `doc/eps: Explained design decisions`
+* `feature/bitflip/write-support`
+* `fix/adcs/235/detumple-command-flipped-axis`
+* `hotfix/antenna/23/remove-deploy-command`
+* `doc/eps/explaining-design-decisions`
 
 # How to branch
 [git-scm.com: Basic branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
