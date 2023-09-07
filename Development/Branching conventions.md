@@ -5,11 +5,14 @@ When creating a new branch for development, the name should look like `<category
 ### Category
 For the category, pick one of the following:
 * `feature` when adding, removing or generally working on a (new) feature.
-* `<TBD> refactor?` when changing/updating code for performance, readability, etc. (e.g. removing useless code, applying improvement)
+* `refactor` when changing/updating code for performance, readability, etc. (e.g. removing useless code, applying improvement)
 * `fix` when fixing a bug in already existing code.
 * `hotfix` when applying a fast-tracked or emergency fix.
 * `test` when working or experimenting with temporary solutions
 * `doc` when working on documentation
+
+> [!WARNING]
+> Developing for solutions that will be run on the MSP (i.e. making changes to `src/main.c`) should be done in a `test` branch. Only changes to `src/main.c` should be merged into the `master` branch when it concerns changes to the actual functionality of the MSP software.
 
 ### Component
 Include the relevant component, e.g.:
