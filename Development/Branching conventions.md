@@ -38,11 +38,19 @@ When there exists an issue that is relevant to your branch, please include the r
 [git-scm.com: Basic branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 
 Create new branch<br>
-`git checkout -b <branchname>`
+```bash
+git checkout -b <branchname>
+``````
 
 Merge branch A into branch B<br>
-`git checkout B`<br>
-`git merge A`
+```bash
+git checkout B
+```
+```bash
+git merge A
+``````
 
-Delete branch<br>
-`git branch -d <branchname>`
+Delete branch
+```bash
+git branch -d <branchname>
+``````
